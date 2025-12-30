@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassy Age Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <div class="glass-container">
+        <header>
+            <h1>Age Calculator</h1>
+            <p>Reveal your timeline</p>
+        </header>
+
+        <div class="input-group">
+            <label for="birthdate">Select Date of Birth</label>
+            <input type="date" id="birthdate">
+        </div>
+
+        <button id="calculateBtn" class="glass-btn">Calculate Age</button>
+
+        <div id="result" class="result-container hidden">
+            <div class="age-display glass-card">
+                <h2>Your Age</h2>
+                <div id="ageOutput" class="highlight-text">--</div>
+            </div>
+
+            <div class="suggestion-display glass-card">
+                <h3>Suggested Height</h3>
+                <p id="heightOutput">--</p>
+                <small>(Based on average growth charts)</small>
+            </div>
+
+            <div class="birthday-display glass-card">
+                <h3>Next Birthday Countdown</h3>
+                <p id="birthdayMessage" class="birthday-msg"></p>
+                <div id="countdown" class="countdown-timer">
+                    <div class="time-unit">
+                        <span id="days">00</span>
+                        <label>Days</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="hours">00</span>
+                        <label>Hours</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="minutes">00</span>
+                        <label>Mins</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="seconds">00</span>
+                        <label>Secs</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+
+</html>
